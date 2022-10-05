@@ -1,1 +1,1 @@
-Welcome to the ares-web wiki!
+ここに開発ルールなど追記してください。
