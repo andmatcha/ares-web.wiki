@@ -1,8 +1,8 @@
 ## もくじ
 
 ## 使用技術
-- Next.js
-- emotion
+- [Next.js](https://nextjs.org/)
+- [emotion](https://emotion.sh/docs/introduction)
 
 ## Branchルール
 
