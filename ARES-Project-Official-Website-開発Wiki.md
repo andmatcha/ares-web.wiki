@@ -1,6 +1,7 @@
 ## 使用技術
 
 - [Next.js](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
 - [emotion](https://emotion.sh/docs/introduction)
 
 ## Branchルール
